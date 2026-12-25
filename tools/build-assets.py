@@ -50,6 +50,8 @@ def voices():
     for w in d['words']:
         rec = f"{W}rec/syl/{syllable[w['w']]}.mp3" if w['w'] in syllable else f"{W}rec/hsk/{w['w']}.mp3"
         add(f"c{w['ch']}", 'w:' + w['w'], rec if os.path.exists(rec) else made('w:' + w['w']))
+    for w in d['words']:
+        for x in w.get('also', []): rec = f'{W}rec/hsk/{x}.mp3'; add(f"c{w['ch']}", 'w:' + x, rec if os.path.exists(rec) else made('w:' + x))
     for w in d['words']: k = ''.join(w['ex']['zh']); add(f"c{w['ch']}", k, made(k))
     for c in d['chapters']:
         for l in c['lines']: k = ''.join(l['zh']); add(f"c{c['n']}", k, made(k))

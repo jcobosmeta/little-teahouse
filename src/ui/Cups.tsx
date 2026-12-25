@@ -6,7 +6,7 @@ import { chapterNow, known } from '../engine/state'
 import { hasClip, say, wordKey } from '../audio'
 import { fmt, useNow, useSave } from '../game'
 import { CupArt, Icon } from './art'
-import { Tips } from './Shift'
+import { Also, Tips } from './Shift'
 import { Strokes } from './Strokes'
 import { Zh } from './Zh'
 
@@ -54,6 +54,7 @@ function Detail({ w, onClose }: { w: Word; onClose: () => void }) {
         <button class="chip" onClick={() => { setTrace(true); setDraw(draw < 0 || !trace ? 0 : draw + 1 < chars.length ? draw + 1 : -1) }}><Icon name="pen" /> {trace && draw >= 0 ? (draw + 1 < chars.length ? 'Next' : 'Close') : 'Trace'}</button>
       </div>
       {w.hint && <p class="hint">{w.hint}</p>}
+      <Also w={w} />
       <div class="example"><Zh tokens={w.ex.zh} mark={w.w} /><p class="en">{w.ex.en}</p>{s.set.sound && hasClip(w.ex.zh.join('')) && <button class="chip small" onClick={() => void say(w.ex.zh.join(''))}><Icon name="sound" /> Sentence</button>}</div>
       <p class="small">{TIERS[t].name}{c.crack ? ', cracked' : ''}{c.gold ? `, ${c.gold} gold ${c.gold === 1 ? 'seam' : 'seams'}` : ''} · earns {fmt(cupIncome(s, c, now))} an hour · {isDue(c, now) ? 'gone cold, waiting for you' : `next review ${ago(c.due - now)}`} · right {c.ok} of {c.ok + c.bad}</p>
     </div></div>

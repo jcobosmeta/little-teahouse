@@ -1,7 +1,7 @@
 import raw from '../data/content.json'
 
 export type Tag = string
-export interface Word { w: string; py: string[]; en: string; tag: Tag; ex: { zh: string[]; en: string }; hint: string; ch: number }
+export interface Word { w: string; py: string[]; en: string; tag: Tag; ex: { zh: string[]; en: string }; hint: string; ch: number; also?: string[] }
 export interface Line { who: string; zh: string[]; en: string }
 export interface Chapter { n: number; zh: string; en: string; intro: string; tips: string[]; lines: Line[]; quiz: { q: string; opts: string[] } }
 
@@ -11,6 +11,7 @@ const data = raw as unknown as {
 export const WORDS = data.words
 export const CHAPTERS = data.chapters
 export const byWord = new Map(WORDS.map((w) => [w.w, w]))
+export const extraOf = (t: string) => data.extra[t]
 export const wordsIn = (ch: number) => WORDS.filter((w) => w.ch === ch)
 export const chapterOf = (n: number) => CHAPTERS[n - 1]
 

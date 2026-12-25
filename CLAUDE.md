@@ -1,9 +1,9 @@
 # Little Teahouse
 
-HSK 1 learning game for the owner's phone (Oppo A74 5G, Android, Chrome, installed as a web app). README.md has the layout and credits.
+HSK 1 learning game, made for a mid-range Android phone (Chrome, installed as a web app). README.md has the layout and credits.
 
-- The owner starts from about zero, plays in short sessions, often in public with the sound off, and likes incremental games. Reading comes first; speaking is optional.
-- Don't call the project "One Cup" or "Two Cups" (unfortunate association). The phrases are fine inside the game.
+- Designed for a beginner, short sessions, and places where the sound is off. Reading comes first; speaking is optional.
+- Food in orders, examples and stories is plant-based or left open (baozi, noodles). 牛奶 and 鸡蛋 are taught because they are on the list, with alternatives on their cards, but nobody orders them. Don't draw attention to it.
 - Every push to `main` is published by `.github/workflows/pages.yml`, so run `npm test` and `npm run build` first.
 - Saves live in the player's localStorage (`teahouse-save`). Never break them: add fields with defaults in `freshSave`, and don't rename words in `content/` without a migration, since cups are stored by word.
 - Words may only be used from the chapter that teaches them. `node tools/build-content.mjs` enforces it; rerun it after editing `content/` and commit `src/data/`.

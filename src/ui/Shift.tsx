@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'preact/hooks'
-import { byWord, chapterOf, pyOf, type Word } from '../engine/content'
+import { byWord, chapterOf, extraOf, joinPy, pyOf, type Word } from '../engine/content'
 import { answer, DAY, newCup, tierOf, TIERS } from '../engine/srs'
 import { globalMult, lvl, streakMult, tip, cupIncome } from '../engine/economy'
-import { makeTask, planShift, sameSentence, specialMult, type Special, type Task } from '../engine/shift'
+import { canOrder, makeTask, planShift, sameSentence, specialMult, type Special, type Task } from '../engine/shift'
 import { pick } from '../engine/rng'
 import { dayKey, known, unreadStory } from '../engine/state'
 import { buzz, change, fmt, getSave, useSave } from '../game'
@@ -185,11 +185,25 @@ export function Meet({ w, onDone, done = 'Put it on the shelf' }: { w: Word; onD
         <button class="chip" onClick={() => setDraw((d) => (d + 1 >= chars.length ? -1 : d + 1))}><Icon name="pen" /> {draw < 0 ? 'Strokes' : draw + 1 < chars.length ? 'Next' : 'Close'}</button>
       </div>
       {w.hint && <p class="hint">{w.hint}</p>}
+      <Also w={w} />
       <div class="example"><Zh tokens={w.ex.zh} mark={w.w} pinyin={s.set.pinyin === 'tap' ? undefined : true} /><p class="en">{w.ex.en}</p>
         {s.set.sound && hasClip(w.ex.zh.join('')) && <button class="chip small" onClick={() => void say(w.ex.zh.join(''))}><Icon name="sound" /> Sentence</button>}</div>
       <button class="main bottom" onClick={onDone}>{done}</button>
     </div>
   )
+}
+
+/** Useful neighbours of a word that aren't on the exam list themselves. */
+export function Also({ w }: { w: Word }) {
+  const s = useSave()
+  if (!w.also) return null
+  return <div class="also"><p>Also good to know</p><div class="row">{w.also.map((t) => { const x = extraOf(t); return <button key={t} onClick={() => { if (s.set.sound) void say(wordKey(t)) }}><b lang="zh-CN">{t}</b><span class="py">{joinPy(x.py)}</span><small>{x.en}</small></button> })}</div></div>
+}
+
+const PRAISE = [['好！', 'hǎo', 'Good!'], ['对！', 'duì', 'Correct!'], ['很好！', 'hěn hǎo', 'Very good!']]
+function Praise({ n }: { n: number }) {
+  const [zh, py, en] = PRAISE[n % PRAISE.length]
+  return <span class="praise"><b lang="zh-CN">{zh}</b><small><span class="py">{py}</span> {en}</small></span>
 }
 
 function Ask({ task, res, onSettle, onSwap }: { task: Task; res: Result; onSettle: (right: boolean, note?: string) => void; onSwap: () => void }) {
@@ -218,7 +232,7 @@ function Ask({ task, res, onSettle, onSwap }: { task: Task; res: Result; onSettl
         {task.kind === 'gap' && <><p class="ask">What’s missing?</p><Zh tokens={w.ex.zh} hide={res ? undefined : w.w} mark={w.w} /><p class="en">{w.ex.en}</p></>}
         {task.kind === 'ear' && <><p class="ask">What did they say?</p><div class="row"><button class="ear" aria-label="Play again" onClick={() => void say(wordKey(w.w))}><Icon name="sound" /></button><button class="ear small" aria-label="Play slowly" onClick={() => void say(wordKey(w.w), 0.7)}><Icon name="slow" /></button></div>{res && <p class="py">{pyOf(w)} · {w.en}</p>}</>}
       </div>
-      <div class={`opts ${task.kind}`}>
+      <div class={`opts k-${task.kind}`}>
         {task.opts!.map((o, i) => (
           <button key={o} class={`opt${res ? (o === task.right ? ' right' : o === chosen ? ' wrong' : ' dim') : ''}`} disabled={!!res} onClick={() => choose(o)}>
             <kbd>{i + 1}</kbd>
@@ -230,11 +244,11 @@ function Ask({ task, res, onSettle, onSwap }: { task: Task; res: Result; onSettl
   )
 }
 
-const TRAY = ['茶', '水', '牛奶', '包子', '鸡蛋', '苹果', '面包', '饺子']
+const TRAY = ['茶', '水', '豆浆', '包子', '豆腐', '苹果', '面包', '饺子']
 function TrayOrder({ task, res, onSettle }: { task: Task; res: Result; onSettle: (right: boolean, note?: string) => void }) {
   const s = useSave(), o = task.order!
   const [tray, setTray] = useState<Record<string, number>>({})
-  const menu = TRAY.filter((x) => s.cups[x])
+  const menu = TRAY.filter((x) => canOrder(x, s))
   const total = Object.values(tray).reduce((a, b) => a + b, 0)
   const add = (x: string, by: number) => { if (res) return; if (s.set.sound) fx.put(); buzz(8); setTray((t) => ({ ...t, [x]: Math.max(0, Math.min(9, (t[x] ?? 0) + by)) })) }
   const serve = () => onSettle(menu.every((x) => (tray[x] ?? 0) === (o.want[x] ?? 0)))
@@ -291,7 +305,7 @@ function Feedback({ task, res, onNext }: { task: Task; res: NonNullable<Result>;
   return (
     <div class={`feedback ${res.right ? 'good' : 'bad'}`} role="status" onClick={res.right ? onNext : undefined}>
       {res.right
-        ? <p class="fbline"><b>{res.mended ? 'Mended with gold' : ['好！', '对！', '很好！'][task.id % 3]}</b> {res.note ?? ''}<span class="gain">+{fmt(res.coins)} <Coin /></span></p>
+        ? <p class="fbline">{res.mended ? <b>Mended with gold</b> : <Praise n={task.id} />} {res.note ?? ''}<span class="gain">+{fmt(res.coins)} <Coin /></span></p>
         : <>
           {task.kind === 'order' || task.kind === 'build'
             ? <p class="fbline"><b>Not quite.</b> {task.kind === 'order' ? 'Compare the counts with the order.' : 'Here is the order it goes in.'}</p>

@@ -100,7 +100,7 @@ export const SPECIALS: Special[] = [
   { id: 'red', zh: '红茶', py: 'hóngchá', en: 'Black tea', what: 'Your streak grows twice as fast' },
   { id: 'white', zh: '白茶', py: 'báichá', en: 'White tea', what: 'The first mistake doesn’t break your streak' },
   { id: 'flower', zh: '花茶', py: 'huāchá', en: 'Flower tea', what: 'Listening pays double' },
-  { id: 'milk', zh: '奶茶', py: 'nǎichá', en: 'Milk tea', what: 'Orders and sentences pay double' },
+  { id: 'fruit', zh: '果茶', py: 'guǒchá', en: 'Fruit tea', what: 'Orders and sentences pay double' },
   { id: 'old', zh: '老茶', py: 'lǎochá', en: 'Aged tea', what: 'Celadon and finer cups pay double' },
   { id: 'big', zh: '大杯茶', py: 'dà bēi chá', en: 'Large tea', what: 'Four more customers this shift' },
   { id: 'gold', zh: '金茶', py: 'jīn chá', en: 'Golden tea', what: 'Mending a cracked cup pays ten times' },
@@ -108,18 +108,25 @@ export const SPECIALS: Special[] = [
 export function offer(s: Save, seed: number): Special[] {
   const anyCrack = Object.values(s.cups).some((c) => c.crack), anyFine = Object.values(s.cups).some((c) => tierOf(c.s) >= 2)
   const ok = SPECIALS.filter((x) => (x.id !== 'flower' || s.set.sound) && (x.id !== 'gold' || anyCrack) && (x.id !== 'old' || anyFine)
-    && (x.id !== 'milk' || known(s).some((w) => w.ch >= 2)) && (x.id !== 'green' || newQuota(s, Date.now()) > 0))
+    && (x.id !== 'fruit' || known(s).some((w) => w.ch >= 2)) && (x.id !== 'green' || newQuota(s, Date.now()) > 0))
   return shuffle(ok, seeded(seed)).slice(0, 3)
 }
 export function specialMult(id: string | null, t: Task, s: Save, mended: boolean) {
   switch (id) {
     case 'green': return t.fresh ? 3 : 1
     case 'flower': return t.kind === 'ear' ? 2 : 1
-    case 'milk': return t.kind === 'order' || t.kind === 'build' || t.kind === 'gap' ? 2 : 1
+    case 'fruit': return t.kind === 'order' || t.kind === 'build' || t.kind === 'gap' ? 2 : 1
     case 'old': return tierOf(s.cups[t.w.w]?.s ?? 0) >= 2 ? 2 : 1
     case 'gold': return mended ? 10 : 1
     default: return 1
   }
+}
+
+/** Soy milk and tofu aren't on the list themselves; they join the menu once the card that shows them has been met. */
+export function canOrder(t: string, s: Save) {
+  if (byWord.has(t)) return !!s.cups[t]
+  const host = WORDS.find((w) => w.also?.includes(t))
+  return !host || !!s.cups[host.w]
 }
 
 /** Lines up a shift: reviews that are due, a few new words, an order or two, and practice to fill the seats. */
@@ -130,12 +137,12 @@ export function planShift(s: Save, now: number, special: string | null, r: Rng =
   const main: Task[] = shuffle(due, r).map((w) => makeTask(kindFor(w, s, r), w, s, r))
 
   const top = Math.max(0, ...known(s).map((w) => w.ch))
-  const metAll = (o: Order) => o.zh.every((t) => !byWord.has(t) || s.cups[t])
+  const metAll = (o: Order) => o.zh.every((t) => canOrder(t, s))
   const menu = shuffle(ORDERS.filter((o) => o.ch <= top && metAll(o)), r)
   // Prefer the harder orders you can now read.
   menu.sort((a, b) => Number(b.ch >= top - 4) - Number(a.ch >= top - 4))
   for (const o of menu.slice(0, 2)) {
-    const w = byWord.get(Object.keys(o.want)[0])!
+    const w = Object.keys(o.want).map((x) => byWord.get(x)).find(Boolean) ?? byWord.get('茶')!
     main.splice(Math.floor(r() * (main.length + 1)), 0, { id: nextId++, kind: 'order', w, order: o })
   }
   const room = seats - main.length - fresh.length * 2

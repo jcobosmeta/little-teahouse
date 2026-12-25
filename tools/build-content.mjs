@@ -11,9 +11,12 @@ const NAMES = {
 const EXTRA = {
   杯: ['bēi', 'cup of, glass of (measure word)', 1], 十二: ['shí èr', 'twelve', 2], 下雪: ['xià xuě', 'to snow', 11],
   星期四: ['xīng qī sì', 'Thursday', 13], 得: ['de', '(links a verb to how it is done)', 14],
+  豆浆: ['dòu jiāng', 'soy milk', 3], 豆腐: ['dòu fu', 'tofu', 3], 燕麦奶: ['yàn mài nǎi', 'oat milk', 3], 杏仁奶: ['xìng rén nǎi', 'almond milk', 3], 素菜: ['sù cài', 'meat-free dishes', 3],
   后来: ['hòu lái', 'later, afterwards', 19], 外国: ['wài guó', 'abroad, foreign country', 19], 回来: ['huí lái', 'to come back', 15],
   您好: ['nín hǎo', 'hello (polite)', 14], 一边: ['yì biān', 'at the same time (used in pairs)', 20], 门: ['mén', 'door', 20],
 }
+// Worth knowing next to a word on the list: shown on its card, and some turn up in orders.
+const ALSO = { 牛奶: ['豆浆', '燕麦奶', '杏仁奶'], 鸡蛋: ['豆腐'], 菜: ['素菜'] }
 const PUNCT = /^[，。？！、：…“”]+$/
 const errors = []
 const chapters = [], words = [], seen = new Map()
@@ -39,7 +42,7 @@ for (const f of readdirSync('content').filter((f) => f.endsWith('.txt')).sort())
       const [w, py, en, tag, zh, exEn, hint = ''] = cols(line)
       if (seen.has(w)) errors.push(`duplicate word ${w}`)
       seen.set(w, ch.n)
-      words.push({ w, py: py.split(/\s+/), en, tag, ex: { zh: zh.split(/\s+/), en: exEn }, hint, ch: ch.n })
+      words.push({ w, py: py.split(/\s+/), en, tag, ex: { zh: zh.split(/\s+/), en: exEn }, hint, ch: ch.n, ...(ALSO[w] && { also: ALSO[w] }) })
     }
   }
 
@@ -82,8 +85,8 @@ const pick = (a) => a[Math.floor(rnd() * a.length)]
 const N = ['', '一', '两', '三', '四', '五', '六', '七', '八', '九']
 const EN = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
 const ITEM = {
-  茶: ['杯', 'cup of tea', 'cups of tea', 'tea'], 水: ['杯', 'glass of water', 'glasses of water', 'water'], 牛奶: ['杯', 'glass of milk', 'glasses of milk', 'milk'],
-  包子: ['个', 'baozi', 'baozi', 'baozi'], 鸡蛋: ['个', 'egg', 'eggs', 'eggs'], 苹果: ['个', 'apple', 'apples', 'apples'], 面包: ['个', 'bread roll', 'bread rolls', 'bread'], 饺子: ['个', 'dumpling', 'dumplings', 'dumplings'],
+  茶: ['杯', 'cup of tea', 'cups of tea', 'tea'], 水: ['杯', 'glass of water', 'glasses of water', 'water'], 豆浆: ['杯', 'glass of soy milk', 'glasses of soy milk', 'soy milk'],
+  包子: ['个', 'baozi', 'baozi', 'baozi'], 豆腐: ['块', 'piece of tofu', 'pieces of tofu', 'tofu'], 苹果: ['个', 'apple', 'apples', 'apples'], 面包: ['个', 'bread roll', 'bread rolls', 'bread'], 饺子: ['个', 'dumpling', 'dumplings', 'dumplings'],
 }
 const part = (it, n) => ({ zh: [N[n], ITEM[it][0], it], en: `${EN[n]} ${ITEM[it][n === 1 ? 1 : 2]}`, it, n })
 const some = (items, max) => part(pick(items), 1 + Math.floor(rnd() * max))

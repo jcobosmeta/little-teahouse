@@ -61,23 +61,23 @@
 包子 | bāo zi | baozi, steamed bun | food | 我 要 三 个 包子 。 | I want three baozi. | 包 is a wrap or a bag. Here the dough wraps the filling.
 面条 | miàn tiáo | noodles | food | 我 吃 面条 。 | I'm having noodles. | 面 flour + 条 strips.
 米饭 | mǐ fàn | cooked rice | food | 你 要 米饭 吗 ？ | Do you want rice? | 米 is a grain of rice bursting open.
-鸡蛋 | jī dàn | egg | food | 两 个 鸡蛋 ， 谢谢 。 | Two eggs, thanks. | 鸡 chicken + 蛋 egg.
+鸡蛋 | jī dàn | egg | food | 我 不 吃 鸡蛋 。 | I don't eat eggs. | 鸡 chicken + 蛋 egg.
 苹果 | píng guǒ | apple | food | 你 要 几 个 苹果 ？ | How many apples do you want? |
 面包 | miàn bāo | bread | food | 我 不 吃 面包 。 | I don't eat bread. | 面 flour + 包 bundle.
 水果 | shuǐ guǒ | fruit | food | 你 吃 水果 吗 ？ | Do you eat fruit? | 水 water + 果 fruit: the juicy kind.
-牛奶 | niú nǎi | milk | drink | 我 要 一 杯 牛奶 。 | I want a glass of milk. | 牛 cow + 奶 milk.
+牛奶 | niú nǎi | milk | drink | 我 不 喝 牛奶 。 | I don't drink milk. | 牛 cow + 奶 milk.
 饺子 | jiǎo zi | dumplings | food | 饺子 很 好吃 ！ | The dumplings are delicious! |
 和 | hé | and (between nouns) | func | 我 要 茶 和 包子 。 | I want tea and baozi. | Joins things, not whole sentences.
 很 | hěn | very; (links to an adjective) | func | 茶 很 好 。 | The tea is good. |
 好吃 | hǎo chī | delicious | adj | 包子 好吃 吗 ？ | Are the baozi good? | good + eat.
 菜 | cài | dish; vegetables | food | 你 的 菜 很 好吃 。 | Your cooking is delicious. | Grass 艹 on top: it grows.
 的 | de | 's; (links a description to a noun) | func | 我 的 茶 。 | My tea. | The most common character in Chinese.
-@小雨 | 你好 ！ 我 要 两 个 包子 和 一 杯 牛奶 。 | Hello! I'd like two baozi and a glass of milk.
+@小雨 | 你好 ！ 我 要 两 个 包子 和 一 杯 豆浆 。 | Hello! I'd like two baozi and a glass of soy milk.
 @你 | 好 。 八 块 钱 。 | Sure. Eight kuai.
 @小雨 | 包子 很 好吃 ！ | The baozi are delicious!
 @你 | 谢谢 ！ 你 要 茶 吗 ？ | Thank you! Would you like tea?
 @小雨 | 不 要 。 我 要 三 个 包子 ！ | No. I want three baozi!
-? What does Xiaoyu want more of? | Baozi | Milk | Tea
+? What does Xiaoyu want more of? | Baozi | Soy milk | Tea
 
 # 4 | 朋友 | Names
 > The regulars start to have names.
@@ -117,7 +117,7 @@
 妈妈 | mā ma | mum | family | 妈妈 的 菜 很 好吃 。 | Mum's cooking is delicious. | 女 woman + 马 mǎ for the sound.
 哥哥 | gē ge | older brother | family | 他 是 我 哥哥 。 | He is my older brother. | Chinese always says whether a sibling is older or younger.
 姐姐 | jiě jie | older sister | family | 你 有 姐姐 吗 ？ | Do you have an older sister? |
-弟弟 | dì di | younger brother | family | 我 弟弟 喝 牛奶 。 | My little brother drinks milk. |
+弟弟 | dì di | younger brother | family | 我 弟弟 喝 豆浆 。 | My little brother drinks soy milk. |
 妹妹 | mèi mei | younger sister | family | 我 没有 妹妹 。 | I don't have a younger sister. |
 孩子 | hái zi | child | people | 你 有 孩子 吗 ？ | Do you have children? | 子 child is there twice.
 女儿 | nǚ ér | daughter | family | 他 的 女儿 叫 小雪 。 | His daughter is called Xiaoxue. |

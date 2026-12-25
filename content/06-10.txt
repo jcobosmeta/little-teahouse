@@ -92,7 +92,7 @@
 今天 | jīn tiān | today | time | 今天 你 想 吃 什么 ？ | What do you want to eat today? | 天 is day.
 明天 | míng tiān | tomorrow | time | 明天 我 在 家 。 | I'll be at home tomorrow. | 明 bright + 天 day. The next bright day.
 昨天 | zuó tiān | yesterday | time | 昨天 我 买 了 一 本 书 。 | I bought a book yesterday. |
-早上 | zǎo shang | (early) morning | time | 我 早上 喝 牛奶 。 | I drink milk in the morning. | 早 is the sun 日 just up.
+早上 | zǎo shang | (early) morning | time | 我 早上 吃 水果 。 | I eat fruit in the morning. | 早 is the sun 日 just up.
 中午 | zhōng wǔ | noon | time | 中午 我 吃 面条 。 | I eat noodles at noon. | 中 is a line through the middle.
 晚上 | wǎn shang | evening, night | time | 你 晚上 喝 茶 吗 ？ | Do you drink tea in the evening? |
 上午 | shàng wǔ | morning (before noon) | time | 今天 上午 他 在 家 。 | He's at home this morning. | above noon.
@@ -125,7 +125,7 @@
 做 | zuò | to do, to make | verb | 你 在 做 什么 ？ | What are you doing? |
 做饭 | zuò fàn | to cook | verb | 我 爸爸 做饭 很 好吃 。 | My dad's cooking is delicious. | make + meal.
 饭 | fàn | meal; rice | food | 你 吃 饭 了 吗 ？ | Have you eaten? | 饣 on the left means food. This question is also a friendly hello.
-去 | qù | to go | verb | 我 去 商店 买 牛奶 。 | I'm going to the shop to buy milk. |
+去 | qù | to go | verb | 我 去 商店 买 水果 。 | I'm going to the shop to buy fruit. |
 回 | huí | to go back, to return | verb | 我 六 点 回 家 。 | I go home at six. | A box within a box, going round.
 @你 | 李医生 ， 你 吃 饭 了 吗 ？ | Dr Li, have you eaten?
 @李医生 | 没有 。 我 今天 太 忙 了 。 | No. I've been far too busy today.

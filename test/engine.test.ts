@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { byWord, CHAPTERS, glossLine, isPunct, joinPy, pyOf, WORDS, wordsIn } from '../src/engine/content'
 import { answer, DAY, HOUR, isDue, MAX_STAGE, newCup, tierOf, WAIT } from '../src/engine/srs'
 import { chestHours, costOf, incomePerHour, setDone, UPGRADES, waiting } from '../src/engine/economy'
-import { kindFor, makeTask, offer, ORDERS, pinyinChoices, planShift, sameSentence } from '../src/engine/shift'
+import { canOrder, kindFor, makeTask, offer, ORDERS, pinyinChoices, planShift, sameSentence } from '../src/engine/shift'
 import { dayKey, freshSave, known, newQuota, parseSave, unreadStory, type Save } from '../src/engine/state'
 import { seeded } from '../src/engine/rng'
 
@@ -65,7 +65,7 @@ describe('exercises', () => {
     for (let n = 0; n <= 300; n += 5) for (let k = 0; k < 6; k++) {
       const x = withWords(n, 1 + (k % 5)), q = planShift(x, T0, k % 2 ? 'big' : null, seeded(n * 10 + k)), met = new Set(Object.keys(x.cups))
       expect(q.length).toBeGreaterThan(7); expect(q.length).toBeLessThan(34)
-      for (const t of q) { if (t.kind === 'meet') met.add(t.w.w); else if (t.order) t.order.zh.forEach((z) => { if (byWord.has(z)) expect(x.cups[z], z).toBeTruthy() }); else expect(met.has(t.w.w)).toBe(true) }
+      for (const t of q) { if (t.kind === 'meet') met.add(t.w.w); else if (t.order) t.order.zh.forEach((z) => expect(canOrder(z, x), z).toBe(true)); else expect(met.has(t.w.w)).toBe(true) }
     }
   })
   it('gives no listening in quiet mode', () => {
@@ -82,6 +82,10 @@ describe('exercises', () => {
     expect(sameSentence('我 昨天 买 了 书'.split(' '), '昨天 我 买 了 书'.split(' '))).toBe(true)
     expect(sameSentence('我 要 茶 和 包子'.split(' '), '我 要 包子 和 茶'.split(' '))).toBe(true)
     expect(sameSentence('茶 要 我'.split(' '), '我 要 茶'.split(' '))).toBe(false)
+  })
+  it('never has anyone order animal products, and offers the alternatives beside the words', () => {
+    for (const o of ORDERS) expect(o.zh.join('')).not.toMatch(/牛奶|鸡蛋|肉|鱼/)
+    expect(byWord.get('牛奶')!.also).toContain('豆浆'); expect(byWord.get('鸡蛋')!.also).toContain('豆腐')
   })
   it('has orders whose items match the sentence', () => {
     for (const o of ORDERS) { const n = '一两三四五六七八九'; for (const [it, k] of Object.entries(o.want)) { const at = o.zh.lastIndexOf(it); expect(n.indexOf(o.zh[at - 2]) + 1).toBe(k) } }

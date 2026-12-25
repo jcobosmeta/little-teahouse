@@ -95,7 +95,7 @@ function Market() {
   return (
     <section class="market"><h2>For the shop</h2>
       {open.map((u) => { const l = lvl(s, u.id), c = costOf(u, l); return (
-        <button key={u.id} class="good" disabled={s.coins < c} onClick={() => buy(u)}>
+        <button key={u.id} class="ware" disabled={s.coins < c} onClick={() => buy(u)}>
           <span class="zh" lang="zh-CN">{u.zh}</span>
           <span class="txt"><b>{u.en}{u.max > 1 && <small> {l}/{u.max}</small>} <span class="py">{u.py}</span></b><small>{u.what}</small></span>
           <span class="price"><Coin /> {fmt(c)}</span>
