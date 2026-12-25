@@ -1,0 +1,135 @@
+# 1 | 你好 | Opening the door
+> You have been given the keys to an old teahouse. It has been shut for years. On the shelf there is one cup.
+! Chinese verbs never change. 喝 is drink, drinks, drinking. No endings to learn, ever.
+! Add 吗 to the end of a sentence and it becomes a yes/no question: 你喝茶 → 你喝茶吗？
+你好 | nǐ hǎo | hello | greet | 你好 ！ 请 喝 茶 。 | Hello! Please have some tea. | 你 you + 好 good.
+我 | wǒ | I, me | pron | 我 喝 茶 。 | I drink tea. |
+你 | nǐ | you | pron | 你 喝 水 吗 ？ | Do you drink water? | The left side 亻 is a standing person. You will see it in many words about people.
+好 | hǎo | good | adj | 你 好 吗 ？ | How are you? | 女 woman beside 子 child.
+茶 | chá | tea | drink | 我 要 茶 。 | I want tea. | Grass 艹 on top, a person 人 in the middle, wood below. Someone among the tea bushes.
+水 | shuǐ | water | drink | 请 喝 水 。 | Please drink some water. | A stream with splashes on both sides.
+喝 | hē | to drink | verb | 你 喝 茶 吗 ？ | Do you drink tea? | The small box 口 on the left is a mouth.
+要 | yào | to want | verb | 你 要 水 吗 ？ | Do you want water? |
+不 | bù | not, no | func | 我 不 喝 水 。 | I don't drink water. | Goes right before the verb. Before a falling tone it is said bú.
+吗 | ma | (makes a yes/no question) | func | 你 要 茶 吗 ？ | Do you want tea? | A mouth 口 plus 马 mǎ, horse, for the sound.
+是 | shì | to be; yes, it is | verb | 是 茶 吗 ？ | Is it tea? |
+谢谢 | xiè xie | thank you | greet | 谢谢 你 ！ | Thank you! | 讠 on the left means speech.
+不客气 | bú kè qi | you're welcome | greet | 不客气 ！ 请 喝 茶 。 | You're welcome! Please have some tea. | Literally "don't be so polite".
+再见 | zài jiàn | goodbye | greet | 谢谢 ， 再见 ！ | Thank you, goodbye! | 再 again + 见 see: see you again.
+请 | qǐng | please; to invite | verb | 请 ！ 请 喝 茶 ！ | Please, have some tea! | Speech 讠 again. The right side 青 qīng gives the sound.
+@小雨 | 你好 ！ | Hello!
+@你 | 你好 ！ 你 喝 茶 吗 ？ | Hello! Do you drink tea?
+@小雨 | 不 ， 谢谢 。 我 要 水 。 | No, thank you. I'd like water.
+@你 | 好 。 请 喝 水 。 | All right. Here is some water.
+@小雨 | 谢谢 你 ！ | Thank you!
+@你 | 不客气 。 再见 ！ | You're welcome. Goodbye!
+? What does Xiaoyu ask for? | Water | Tea | Nothing
+
+# 2 | 一二三 | Counting cups
+> Word gets around: the teahouse is open. An old man takes the table by the window.
+! You can't put a number straight onto a noun. A measure word goes between: 三杯茶, three cups of tea. 个 is the one for most things.
+! "Two of something" is 两, not 二: 两杯茶. Use 二 for counting and for numbers like 十二.
+! 十二 is 12, 二十 is 20, 二十二 is 22. That's the whole system.
+一 | yī | one | num | 一 杯 茶 。 | One cup of tea. | Its tone moves: yí before a falling tone, yì before the others.
+二 | èr | two (the number) | num | 二 十 块 钱 。 | Twenty kuai. |
+三 | sān | three | num | 我 要 三 杯 茶 。 | I want three cups of tea. |
+四 | sì | four | num | 四 杯 水 ， 谢谢 。 | Four glasses of water, thanks. |
+五 | wǔ | five | num | 五 块 钱 。 | Five kuai. |
+六 | liù | six | num | 六 杯 茶 ， 是 吗 ？ | Six cups of tea, right? |
+七 | qī | seven | num | 我 要 七 个 。 | I want seven. |
+八 | bā | eight | num | 八 块 钱 ， 谢谢 。 | Eight kuai, thank you. | The lucky number.
+九 | jiǔ | nine | num | 九 杯 茶 ？ 好 ！ | Nine cups of tea? All right! |
+十 | shí | ten | num | 十 块 钱 ， 好 吗 ？ | Ten kuai, okay? |
+两 | liǎng | two (of something) | num | 我 要 两 杯 茶 。 | I want two cups of tea. | Two people under one roof, more or less.
+个 | gè | (measure word for most things) | func | 你 要 几 个 ？ | How many do you want? |
+几 | jǐ | how many (a few) | ask | 你 要 几 杯 茶 ？ | How many cups of tea do you want? | For small numbers, about ten or fewer.
+块 | kuài | kuai (everyday word for yuan) | func | 三 块 钱 。 | Three kuai. | Literally "lump", from lumps of silver.
+钱 | qián | money | thing | 几 块 钱 ？ | How many kuai? | 钅 on the left means metal.
+@你 | 你好 ！ 你 喝 茶 吗 ？ | Hello! Do you drink tea?
+@王先生 | 是 。 我 要 两 杯 茶 。 | Yes. I'd like two cups of tea.
+@你 | 两 杯 ？ | Two cups?
+@王先生 | 是 ， 两 杯 。 几 块 钱 ？ | Yes, two. How much?
+@你 | 十 块 钱 。 | Ten kuai.
+@王先生 | 好 。 谢谢 。 | Fine. Thank you.
+? Mr Wang is alone. How many cups does he order? | Two | One | Ten
+
+# 3 | 好吃 | Something to eat
+> Tea alone won't pay the rent. You clean the old stove.
+! 很 links a noun to an adjective: 茶很好, the tea is good. Don't use 是 there.
+! 的 works like 's: 我的茶, my tea.
+吃 | chī | to eat | verb | 你 吃 包子 吗 ？ | Do you eat baozi? | Mouth 口 again, like 喝.
+包子 | bāo zi | baozi, steamed bun | food | 我 要 三 个 包子 。 | I want three baozi. | 包 is a wrap or a bag. Here the dough wraps the filling.
+面条 | miàn tiáo | noodles | food | 我 吃 面条 。 | I'm having noodles. | 面 flour + 条 strips.
+米饭 | mǐ fàn | cooked rice | food | 你 要 米饭 吗 ？ | Do you want rice? | 米 is a grain of rice bursting open.
+鸡蛋 | jī dàn | egg | food | 两 个 鸡蛋 ， 谢谢 。 | Two eggs, thanks. | 鸡 chicken + 蛋 egg.
+苹果 | píng guǒ | apple | food | 你 要 几 个 苹果 ？ | How many apples do you want? |
+面包 | miàn bāo | bread | food | 我 不 吃 面包 。 | I don't eat bread. | 面 flour + 包 bundle.
+水果 | shuǐ guǒ | fruit | food | 你 吃 水果 吗 ？ | Do you eat fruit? | 水 water + 果 fruit: the juicy kind.
+牛奶 | niú nǎi | milk | drink | 我 要 一 杯 牛奶 。 | I want a glass of milk. | 牛 cow + 奶 milk.
+饺子 | jiǎo zi | dumplings | food | 饺子 很 好吃 ！ | The dumplings are delicious! |
+和 | hé | and (between nouns) | func | 我 要 茶 和 包子 。 | I want tea and baozi. | Joins things, not whole sentences.
+很 | hěn | very; (links to an adjective) | func | 茶 很 好 。 | The tea is good. |
+好吃 | hǎo chī | delicious | adj | 包子 好吃 吗 ？ | Are the baozi good? | good + eat.
+菜 | cài | dish; vegetables | food | 你 的 菜 很 好吃 。 | Your cooking is delicious. | Grass 艹 on top: it grows.
+的 | de | 's; (links a description to a noun) | func | 我 的 茶 。 | My tea. | The most common character in Chinese.
+@小雨 | 你好 ！ 我 要 两 个 包子 和 一 杯 牛奶 。 | Hello! I'd like two baozi and a glass of milk.
+@你 | 好 。 八 块 钱 。 | Sure. Eight kuai.
+@小雨 | 包子 很 好吃 ！ | The baozi are delicious!
+@你 | 谢谢 ！ 你 要 茶 吗 ？ | Thank you! Would you like tea?
+@小雨 | 不 要 。 我 要 三 个 包子 ！ | No. I want three baozi!
+? What does Xiaoyu want more of? | Baozi | Milk | Tea
+
+# 4 | 朋友 | Names
+> The regulars start to have names.
+! Questions keep the same word order as the answer. 你叫什么名字？ is literally "you are called what name?"
+! 呢 bounces a question back: 我很好，你呢？ I'm well, and you?
+他 | tā | he, him | pron | 他 是 老师 。 | He is a teacher. | The person 亻 on the left.
+她 | tā | she, her | pron | 她 是 我 的 朋友 。 | She is my friend. | Same sound as 他, but with 女 woman on the left.
+谁 | shéi | who | ask | 他 是 谁 ？ | Who is he? |
+什么 | shén me | what | ask | 你 喝 什么 ？ | What will you drink? |
+名字 | míng zi | name | thing | 你 的 名字 很 好 。 | Your name is nice. |
+叫 | jiào | to be called | verb | 你 叫 什么 名字 ？ | What's your name? | A mouth 口 calling out.
+人 | rén | person | people | 他 是 好 人 。 | He is a good person. | Two legs, walking.
+中国 | zhōng guó | China | place | 我 朋友 是 中国 人 。 | My friend is Chinese. | 中 middle + 国 country.
+老师 | lǎo shī | teacher | people | 老师 ， 你好 ！ | Hello, teacher! |
+学生 | xué sheng | student | people | 你 是 学生 吗 ？ | Are you a student? |
+朋友 | péng you | friend | people | 你 是 我 的 朋友 。 | You are my friend. | 朋 is two 月 side by side, a matching pair.
+认识 | rèn shi | to know (someone) | verb | 你 认识 他 吗 ？ | Do you know him? | Speech 讠 twice.
+高兴 | gāo xìng | happy, glad | adj | 认识 你 很 高兴 。 | Nice to meet you. | 高 high + 兴 spirits.
+也 | yě | also, too | func | 我 也 是 学生 。 | I'm a student too. | Always before the verb, never at the end.
+呢 | ne | and …? (bounces a question back) | func | 我 喝 茶 ， 你 呢 ？ | I'm having tea, and you? |
+@小雨 | 你好 ！ 你 叫 什么 名字 ？ 我 叫 小雨 。 | Hello! What's your name? I'm Xiaoyu.
+@李医生 | 你好 ， 小雨 。 你 是 学生 吗 ？ | Hello, Xiaoyu. Are you a student?
+@小雨 | 是 ， 我 是 学生 。 你 呢 ？ 你 是 老师 吗 ？ | Yes, I'm a student. And you? Are you a teacher?
+@李医生 | 不 是 。 我 叫 李医生 ！ | No. They call me Dr Li!
+@小雨 | 认识 你 很 高兴 ！ 他 是 谁 ？ | Nice to meet you! Who is he?
+@李医生 | 他 是 王先生 。 他 要 两 杯 茶 。 | That's Mr Wang. He orders two cups of tea.
+? What is Xiaoyu? | A student | A teacher | A doctor
+
+# 5 | 家 | Family
+> A small boy comes in alone and counts his coins on the counter.
+! To say "don't have", use 没有, never 不有: 我没有哥哥.
+! 们 makes people plural: 我们 we, 你们 you all, 他们 they.
+家 | jiā | home; family | place | 我 家 有 四 个 人 。 | There are four people in my family. | A roof 宀 with a pig 豕 under it: once, a proper household.
+有 | yǒu | to have; there is | verb | 你 有 茶 吗 ？ | Do you have tea? |
+没有 | méi yǒu | not have; there isn't | verb | 我 没有 钱 。 | I have no money. |
+爸爸 | bà ba | dad | family | 我 爸爸 是 老师 。 | My dad is a teacher. | 父 father on top, 巴 bā below for the sound.
+妈妈 | mā ma | mum | family | 妈妈 的 菜 很 好吃 。 | Mum's cooking is delicious. | 女 woman + 马 mǎ for the sound.
+哥哥 | gē ge | older brother | family | 他 是 我 哥哥 。 | He is my older brother. | Chinese always says whether a sibling is older or younger.
+姐姐 | jiě jie | older sister | family | 你 有 姐姐 吗 ？ | Do you have an older sister? |
+弟弟 | dì di | younger brother | family | 我 弟弟 喝 牛奶 。 | My little brother drinks milk. |
+妹妹 | mèi mei | younger sister | family | 我 没有 妹妹 。 | I don't have a younger sister. |
+孩子 | hái zi | child | people | 你 有 孩子 吗 ？ | Do you have children? | 子 child is there twice.
+女儿 | nǚ ér | daughter | family | 他 的 女儿 叫 小雪 。 | His daughter is called Xiaoxue. |
+我们 | wǒ men | we, us | pron | 我们 喝 什么 茶 ？ | Which tea shall we have? |
+你们 | nǐ men | you (all) | pron | 你们 要 吃 什么 ？ | What would you all like to eat? |
+他们 | tā men | they, them | pron | 他们 是 我 的 学生 。 | They are my students. |
+们 | men | (plural for people) | func | 我们 是 朋友 。 | We are friends. | Person 亻 + 门 mén, door, for the sound.
+@你 | 你好 ！ 你 叫 什么 名字 ？ | Hello! What's your name?
+@乐乐 | 我 叫 乐乐 。 我 有 五 块 钱 ！ | I'm Lele. I have five kuai!
+@你 | 你 要 什么 ？ | What would you like?
+@乐乐 | 我 要 三 个 包子 。 我 、 妈妈 和 姐姐 ！ | Three baozi. For me, Mum and my sister!
+@王先生 | 好 孩子 。 我 也 有 一 个 女儿 。 | Good kid. I have a daughter too.
+@乐乐 | 她 叫 什么 ？ | What's her name?
+@王先生 | 她 叫 小雪 。 | Her name is Xiaoxue.
+? Who are the baozi for? | Lele, his mum and his sister | Mr Wang's daughter | Lele's teacher

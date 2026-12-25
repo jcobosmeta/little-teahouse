@@ -1,0 +1,135 @@
+# 11 | 天气 | First cold day
+> The window steams up. Everyone who comes in stays longer than they meant to.
+! 觉得 introduces an opinion: 我觉得很好, I think it's good.
+! 有点 is "a bit" with a hint of complaint: 有点冷, a bit too cold. 一点 goes after: 便宜一点.
+天气 | tiān qì | weather | nature | 今天 天气 真 好 ！ | The weather is lovely today! | 天 sky + 气 air.
+冷 | lěng | cold | adj | 你 冷 不 冷 ？ | Are you cold? | The two drops 冫 on the left are ice.
+热 | rè | hot | adj | 茶 太 热 了 。 | The tea is too hot. | Fire 灬 underneath.
+雨 | yǔ | rain | nature | 今天 的 雨 很 大 。 | It's raining hard today. | Drops falling past a window.
+下雨 | xià yǔ | to rain | verb | 明天 下雨 吗 ？ | Will it rain tomorrow? | The rain "comes down" 下.
+雪 | xuě | snow | nature | 孩子 们 非常 喜欢 雪 。 | Children really love snow. | 雨 rain on top. Snow, frost and thunder all have it.
+天 | tiān | day; sky | nature | 我 想 休息 三 天 。 | I want to rest for three days. | One line above 大.
+怎么样 | zěn me yàng | how is it? how about it? | ask | 今天 天气 怎么样 ？ | What's the weather like today? |
+觉得 | jué de | to feel, to think | verb | 我 觉得 这个 很 好吃 。 | I think this is delicious. |
+非常 | fēi cháng | extremely | func | 她 今天 非常 高兴 。 | She is extremely happy today. |
+有点 | yǒu diǎn | a bit, somewhat | func | 我 有点 冷 。 | I'm a bit cold. |
+外边 | wài bian | outside | place | 外边 在 下雨 。 | It's raining outside. | outside + side.
+穿 | chuān | to wear, to put on | verb | 今天 冷 ， 你 穿 什么 ？ | It's cold today. What will you wear? |
+衣服 | yī fu | clothes | thing | 我 想 买 衣服 。 | I want to buy clothes. |
+件 | jiàn | (measure word for clothes, matters) | func | 这 件 衣服 太 大 了 。 | This piece of clothing is too big. |
+@小雨 | 今天 真 冷 ！ 外边 下雪 了 ！ | It's really cold today! It's snowing outside!
+@你 | 你 穿 了 几 件 衣服 ？ | How many layers are you wearing?
+@小雨 | 五 件 ！ 我 觉得 我 是 一 个 包子 。 | Five! I feel like a baozi.
+@王先生 | 我 喜欢 雪 。 我 女儿 叫 小雪 ， 那 天 也 下雪 。 | I like snow. My daughter is called Xiaoxue. It was snowing that day too.
+@你 | 她 那儿 天气 怎么样 ？ | What's the weather like where she is?
+@王先生 | 她 那儿 非常 热 。 没有 雪 。 | It's extremely hot there. There is no snow.
+? Why is Mr Wang's daughter called 小雪? | It snowed the day she was born | She likes the cold | She lives where it snows
+
+# 12 | 写字 | Lele's homework
+> Lele does homework at the corner table now. He says it is because of the light. It is because of the baozi.
+! 会 is a skill you learned: 我会说中文. Two other words for "can", 能 and 可以, come later.
+! 在 before a verb means "in the middle of": 我在学习, I'm studying.
+学校 | xué xiào | school | place | 学校 里 有 很 多 学生 。 | There are many students at the school. |
+学习 | xué xí | to study | verb | 我 在 家 学习 。 | I study at home. |
+学 | xué | to learn | verb | 你 学 什么 ？ | What are you learning? | A child 子 under a roof.
+汉语 | hàn yǔ | Chinese (language) | study | 我 在 学 汉语 。 | I'm learning Chinese. |
+汉字 | hàn zì | Chinese character | study | 这个 汉字 很 多 人 不 认识 。 | Many people don't know this character. |
+中文 | zhōng wén | Chinese (language, writing) | study | 你 的 中文 很 好 ！ | Your Chinese is very good! | People will say this to you after two words.
+写 | xiě | to write | verb | 你 会 写 你 的 名字 吗 ？ | Can you write your name? |
+字 | zì | character, word | study | 这 是 什么 字 ？ | What character is this? | A child 子 under a roof 宀.
+读 | dú | to read (aloud) | verb | 这个 字 我 不 会 读 。 | I can't read this character. | Speech 讠 + 卖.
+说 | shuō | to speak, to say | verb | 你 会 说 中文 吗 ？ | Can you speak Chinese? | Speech 讠.
+会 | huì | can, to know how to | verb | 我 会 做 面条 。 | I know how to make noodles. |
+同学 | tóng xué | classmate | people | 她 是 我 同学 。 | She's my classmate. | same + study.
+上课 | shàng kè | to have class | verb | 我 八 点 上课 。 | I have class at eight. | You go up to class, as with 上班.
+下课 | xià kè | to finish class | verb | 你们 几 点 下课 ？ | What time does your class finish? |
+课 | kè | lesson, class | study | 我 今天 没有 课 。 | I have no classes today. | Speech 讠 + 果 guǒ for the sound.
+@你 | 乐乐 ， 你 在 写 什么 ？ | Lele, what are you writing?
+@乐乐 | 我 在 写 汉字 。 老师 说 要 写 一 百 个 ！ | I'm writing characters. The teacher says a hundred!
+@你 | 这个 字 是 什么 ？ | What's this character?
+@乐乐 | 是 “ 茶 ” ！ 你 会 写 吗 ？ | It's "tea"! Can you write it?
+@你 | 我 会 读 ， 不 会 写 。 我 也 在 学习 。 | I can read it, but not write it. I'm learning too.
+@乐乐 | 好 ！ 我 是 你 的 老师 。 现在 上课 ！ | Good! I'm your teacher. Class starts now!
+? Who becomes the teacher? | Lele | You | Xiaoyu
+
+# 13 | 几月几号 | The calendar
+> You find the previous owner's calendar behind the door. One date has a circle around it.
+! Dates go big to small, like the time: 2026年12月25号. Months are just numbers: 三月 is March.
+! Weekdays are numbers too: 星期一 is Monday, 星期六 is Saturday. Only Sunday is different: 星期天.
+年 | nián | year | time | 一 年 有 十二 个 月 。 | There are twelve months in a year. |
+月 | yuè | month; moon | time | 现在 是 几 月 ？ | What month is it now? | A crescent moon.
+号 | hào | day of the month; number | time | 今天 几 号 ？ | What's the date today? |
+日 | rì | day; sun | time | 今天 是 一 月 一 日 。 | Today is January 1st. | The sun, squared off.
+星期 | xīng qī | week | time | 今天 星期 几 ？ | What day is it today? | star + period.
+星期天 | xīng qī tiān | Sunday | time | 星期天 我 休息 。 | I rest on Sundays. |
+星期日 | xīng qī rì | Sunday (more formal) | time | 星期日 公司 没有 人 。 | On Sunday there's nobody at the office. | The written version of 星期天.
+今年 | jīn nián | this year | time | 今年 我 想 学 中文 。 | This year I want to learn Chinese. |
+明年 | míng nián | next year | time | 明年 我 去 中国 。 | Next year I'm going to China. |
+去年 | qù nián | last year | time | 去年 我 没有 工作 。 | Last year I had no job. | The year that has gone 去.
+岁 | suì | years old | time | 你 今年 几 岁 ？ | How old are you? (to a child) |
+时间 | shí jiān | time | time | 你 明天 有 时间 吗 ？ | Do you have time tomorrow? |
+见 | jiàn | to see, to meet | verb | 明天 见 ！ | See you tomorrow! | The same 见 as in 再见.
+给 | gěi | to give; to, for | verb | 我 给 你 一 本 书 。 | I'll give you a book. | Thread 纟 on the left.
+都 | dōu | all, both | func | 我们 都 喜欢 喝 茶 。 | We all like tea. |
+@你 | 王先生 ， 今天 几 号 ？ | Mr Wang, what's the date today?
+@王先生 | 今天 一 月 八 号 ， 星期四 。 | It's Thursday, January 8th.
+@你 | 一 月 八 号 ？ 这 是 谁 写 的 ？ | January 8th? Who wrote this?
+@王先生 | 是 我 朋友 写 的 。 去年 ， 这儿 是 她 的 商店 。 | My friend did. Last year this was her shop.
+@王先生 | 今天 小雪 三 十 岁 了 。 | Xiaoxue turns thirty today.
+@小雨 | 我们 给 她 做 面条 ！ | Let's make noodles for her!
+@王先生 | 她 不 在 这儿 … 好 ， 我们 都 吃 ！ | She isn't here… All right, let's all have some!
+? What is special about January 8th? | It is Xiaoxue's birthday | The teahouse opened | Mr Wang moved away
+
+# 14 | 喂 | The telephone
+> The old telephone on the wall rings. Nobody knew it still worked.
+! 喂 answers the phone, and only the phone. It is usually said with a rising tone: wéi?
+! 您 is a polite 你, for elders and customers. Titles go after the name: 王先生, 李女士.
+电话 | diàn huà | telephone, phone call | thing | 你 的 电话 是 多少 ？ | What's your phone number? | 电 electric + 话 speech.
+打电话 | dǎ diàn huà | to make a phone call | verb | 我 在 给 妈妈 打电话 。 | I'm calling my mum. | 打 is to hit. You "hit" a phone call.
+喂 | wèi | hello (on the phone) | greet | 喂 ， 你好 ！ 请问 您 找 谁 ？ | Hello! Who are you looking for? | Mouth 口 again.
+您 | nín | you (polite) | pron | 您 要 喝 什么 ？ | What would you like to drink? | 你 with 心 heart underneath.
+先生 | xiān sheng | Mr; sir | people | 先生 ， 您 几 点 有 时间 ？ | Sir, what time are you free? |
+女士 | nǚ shì | Ms; madam | people | 那个 女士 是 谁 ？ | Who is that lady? |
+说话 | shuō huà | to talk | verb | 你们 在 说话 吗 ？ | Are you talking? |
+听 | tīng | to listen | verb | 我 在 听 你 说话 。 | I'm listening to you. | A mouth 口 on the left, oddly. The older form had an ear.
+听见 | tīng jiàn | to hear | verb | 你 听见 了 吗 ？ | Did you hear that? | listen + perceive.
+问 | wèn | to ask | verb | 我 问 老师 。 | I'll ask the teacher. | A mouth 口 at the door 门.
+请问 | qǐng wèn | excuse me, may I ask | greet | 请问 ， 现在 几 点 ？ | Excuse me, what time is it? | Start any question to a stranger with this.
+问题 | wèn tí | question; problem | study | 我 有 一 个 问题 。 | I have a question. |
+知道 | zhī dào | to know (a fact) | verb | 我 不 知道 。 | I don't know. | Facts are 知道, people are 认识.
+找 | zhǎo | to look for | verb | 我 在 找 我 的 手机 。 | I'm looking for my phone. |
+对 | duì | right, correct | adj | 对 ， 你 说 得 对 。 | Yes, you're right. |
+@你 | 喂 ， 你好 ！ 请问 您 找 谁 ？ | Hello! Who are you looking for, please?
+@小雪 | 您好 。 我 找 王先生 。 他 在 吗 ？ | Hello. I'm looking for Mr Wang. Is he there?
+@你 | 他 今天 不 在 。 请问 您 是 … ？ | He isn't here today. May I ask who's calling?
+@小雪 | 我 是 他 女儿 。 他 的 手机 没有 人 听 。 | I'm his daughter. Nobody is answering his mobile.
+@你 | 小雪 ！ 我 知道 你 ！ 你 的 杯子 在 这儿 。 | Xiaoxue! I know about you! Your cup is here.
+@小雪 | 我 的 … 杯子 ？ | My… cup?
+? Why does Xiaoxue call the teahouse? | Her father isn't answering his mobile | She wants to order tea | She lost her cup
+
+# 15 | 坐车 | Across the city
+> Mr Wang has not come in for three days. His table is empty. You have his address, and no idea where it is.
+! 坐 sits you on any transport: 坐火车, 坐飞机. If you're the driver, it's 开车.
+! 怎么 + verb asks how to do something: 怎么去？ How do I get there?
+车 | chē | car, vehicle | travel | 那 是 谁 的 车 ？ | Whose car is that? | A cart seen from above, wheels and axle.
+出租车 | chū zū chē | taxi | travel | 我们 坐 出租车 去 。 | We'll go by taxi. |
+火车 | huǒ chē | train | travel | 火车 几 点 到 ？ | What time does the train arrive? | fire + vehicle: steam.
+飞机 | fēi jī | plane | travel | 飞机 上 有 很 多 人 。 | There are a lot of people on the plane. | flying + machine.
+开车 | kāi chē | to drive | verb | 你 会 开车 吗 ？ | Can you drive? |
+开 | kāi | to open; to turn on; to drive | verb | 商店 几 点 开 ？ | What time does the shop open? | Two hands lifting the bar off a door.
+坐 | zuò | to sit; to go by | verb | 请 坐 ！ | Please, sit down! | Two people 人 sitting on the ground 土.
+到 | dào | to arrive; to | verb | 我 到 了 ！ | I'm here! | 刂 on the right is dāo, knife, for the sound.
+来 | lái | to come | verb | 你 什么 时候 来 ？ | When are you coming? |
+怎么 | zěn me | how | ask | 这个 字 怎么 读 ？ | How do you read this character? |
+哪里 | nǎ lǐ | where | ask | 你 家 在 哪里 ？ | Where is your home? | Same as 哪儿. The 儿 forms are more northern.
+这里 | zhè lǐ | here | place | 这里 有 人 吗 ？ | Is anyone sitting here? |
+那里 | nà lǐ | there | place | 那里 有 一 个 超市 。 | There's a supermarket there. |
+前 | qián | front, before | place | 三 年 前 ， 我 在 中国 工作 。 | Three years ago I worked in China. |
+后 | hòu | behind, after | place | 下课 后 我 去 找 你 。 | I'll come and find you after class. |
+@你 | 请问 ， 这里 怎么 去 ？ | Excuse me, how do I get here?
+@李医生 | 坐 出租车 去 有点 贵 。 我 开车 去 ， 你 来 吗 ？ | A taxi is a bit expensive. I'm driving there, are you coming?
+@你 | 太 好 了 ！ 谢谢 ！ | Great! Thank you!
+@李医生 | 我们 到 了 。 他 家 在 那里 。 | We're here. His home is over there.
+@你 | 王先生 ！ 您 在 家 吗 ？ | Mr Wang! Are you home?
+@王先生 | 你们 怎么 来 了 ？ 请 坐 … | What brings you here? Please, sit…
+? How do you get to Mr Wang's home? | In Dr Li's car | By taxi | By train

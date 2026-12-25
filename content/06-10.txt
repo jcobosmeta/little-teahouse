@@ -1,0 +1,137 @@
+# 6 | 这个那个 | Things on the shelf
+> Behind the counter you find boxes. Nobody remembers what is in them.
+! 想 is softer than 要: 我想喝茶, I'd like to drink tea. 我要 is what you say when ordering.
+! 这 this, 那 that, 哪 which. Add 个 when a thing follows: 这个杯子.
+这 | zhè | this | pron | 这 是 什么 ？ | What is this? |
+那 | nà | that | pron | 那 是 我 的 杯子 。 | That is my cup. |
+哪 | nǎ | which | ask | 你 要 哪 本 书 ？ | Which book do you want? | 那 with a mouth 口: "that" turned into a question.
+这个 | zhè ge | this one | pron | 我 要 这个 。 | I want this one. | Point and say it. Works in every shop.
+那个 | nà ge | that one | pron | 那个 人 是 谁 ？ | Who is that person? |
+哪个 | nǎ ge | which one | ask | 你 要 哪个 ？ | Which one do you want? |
+东西 | dōng xi | thing, stuff | thing | 这 是 什么 东西 ？ | What is this thing? | 东 east + 西 west. Together, just "stuff".
+杯子 | bēi zi | cup | thing | 这个 杯子 很 好 。 | This cup is nice. | Wood 木 on the left.
+桌子 | zhuō zi | table | thing | 这 是 你们 的 桌子 。 | This is your table. | Wood 木 at the bottom.
+椅子 | yǐ zi | chair | thing | 这 是 谁 的 椅子 ？ | Whose chair is this? | Wood 木 on the left.
+书 | shū | book | thing | 这 是 我 的 书 。 | This is my book. |
+本 | běn | (measure word for books) | func | 我 有 五 本 书 。 | I have five books. | A tree 木 with its root marked: books are bound at the root.
+手机 | shǒu jī | mobile phone | thing | 你 的 手机 呢 ？ | Where's your phone? | 手 hand + 机 machine.
+喜欢 | xǐ huan | to like | verb | 你 喜欢 喝 什么 茶 ？ | What tea do you like? |
+想 | xiǎng | would like to; to think; to miss | verb | 我 想 喝 茶 。 | I'd like some tea. | 心 heart at the bottom: thinking is done with the heart.
+@小雨 | 这 是 什么 东西 ？ | What's this thing?
+@你 | 那 是 一 个 杯子 。 | That's a cup.
+@小雨 | 我 喜欢 这个 杯子 ！ 是 谁 的 ？ | I like this cup! Whose is it?
+@王先生 | 是 我 女儿 的 。 | It's my daughter's.
+@小雨 | 那 两 杯 茶 ， 一 杯 是 她 的 吗 ？ | So of the two cups of tea, one is hers?
+@王先生 | 是 。 我 很 想 她 。 | Yes. I miss her very much.
+? Who does the second cup belong to? | Mr Wang's daughter | Xiaoyu | Nobody knows
+
+# 7 | 多少钱 | The market
+> You need more cups. The market is loud, and everyone is better at this than you.
+! 太…了 means "too": 太贵了！ Too expensive! It is the start of every good bargain.
+! 多少 asks how many or how much, for any size of number. 多少钱？ How much is it?
+买 | mǎi | to buy | verb | 你 想 买 什么 ？ | What would you like to buy? | Third tone, dips down.
+卖 | mài | to sell | verb | 他 卖 水果 。 | He sells fruit. | 买 with a 十 on top. Fourth tone, falls.
+多少 | duō shao | how much, how many | ask | 这个 多少 钱 ？ | How much is this? | many + few.
+贵 | guì | expensive | adj | 这个 杯子 很 贵 。 | This cup is expensive. | 贝 at the bottom is a shell. Shells were once money.
+便宜 | pián yi | cheap | adj | 苹果 很 便宜 。 | The apples are cheap. |
+太 | tài | too, extremely | func | 太 好 了 ！ | Great! | 大 big, with one drop extra.
+了 | le | (something is done, or has changed) | func | 我 买 了 两 个 杯子 。 | I bought two cups. |
+大 | dà | big | adj | 这个 包子 很 大 ！ | This baozi is big! | A person with arms stretched wide.
+小 | xiǎo | small | adj | 我 要 小 的 。 | I want the small one. |
+商店 | shāng diàn | shop | place | 这个 商店 卖 杯子 。 | This shop sells cups. |
+超市 | chāo shì | supermarket | place | 超市 的 水果 很 贵 。 | The supermarket's fruit is expensive. | super + market. Exactly as it sounds.
+还 | hái | also, still | func | 你 还 要 什么 ？ | What else would you like? |
+百 | bǎi | hundred | num | 一 百 块 钱 。 | A hundred kuai. | 一 on top of 白.
+一点 | yì diǎn | a little | num | 我 想 吃 一点 东西 。 | I'd like to eat a little something. |
+多 | duō | many, a lot | adj | 你 的 书 很 多 。 | You have a lot of books. | Two 夕 stacked up.
+@你 | 你好 ！ 这个 杯子 多少 钱 ？ | Hello! How much is this cup?
+@老人 | 一 百 块 。 | A hundred kuai.
+@你 | 一 百 块 ？ 太 贵 了 ！ | A hundred? Too expensive!
+@老人 | 这个 杯子 很 好 。 九 十 块 ， 好 吗 ？ | It's a very good cup. Ninety, okay?
+@你 | 便宜 一点 ！ 五 十 块 。 | A bit cheaper! Fifty.
+@老人 | 好 ， 好 。 你 还 要 什么 ？ | Fine, fine. Anything else?
+@你 | 还 要 那个 小 的 ！ | That small one too!
+? What does the cup cost in the end? | 50 kuai | 90 kuai | 100 kuai
+
+# 8 | 猫 | Mimi
+> It rains all night. In the morning there is a cat on the biggest chair. It doesn't look like it is leaving.
+! 在 says where something is: 猫在这儿, the cat is here. No 是 needed.
+! Place words come after the thing: 桌子上 on the table, 杯子里 in the cup.
+猫 | māo | cat | animal | 那 只 猫 是 谁 的 ？ | Whose cat is that? | 犭 on the left means animal. And yes, it sounds like one.
+狗 | gǒu | dog | animal | 我 喜欢 狗 。 | I like dogs. | 犭 again, same as in 猫.
+只 | zhī | (measure word for animals) | func | 我 有 一 只 猫 。 | I have a cat. |
+它 | tā | it | pron | 它 叫 米米 。 | It's called Mimi. | The third tā, for animals and things.
+看 | kàn | to look, to watch, to read | verb | 你 看 ！ 一 只 猫 ！ | Look! A cat! | A hand 手 shading an eye 目.
+在 | zài | to be at; in, at | verb | 你 在 哪儿 ？ | Where are you? |
+里 | lǐ | inside | place | 杯子 里 有 茶 。 | There is tea in the cup. |
+上 | shàng | on, above, up | place | 猫 在 桌子 上 。 | The cat is on the table. | A mark above the line.
+下 | xià | under, below, down | place | 狗 在 桌子 下 。 | The dog is under the table. | A mark below the line.
+哪儿 | nǎr | where | ask | 米米 在 哪儿 ？ | Where is Mimi? |
+这儿 | zhèr | here | place | 它 在 这儿 ！ | It's here! |
+那儿 | nàr | there | place | 你 的 书 在 那儿 。 | Your book is there. |
+睡觉 | shuì jiào | to sleep | verb | 猫 在 椅子 上 睡觉 。 | The cat is sleeping on the chair. | 目 eye on the left of 睡.
+玩 | wán | to play, to have fun | verb | 孩子 们 在 那儿 玩 。 | The children are playing there. |
+真 | zhēn | really, truly | func | 这 只 猫 真 大 ！ | This cat is really big! |
+@乐乐 | 你 看 ！ 椅子 上 有 一 只 猫 ！ | Look! There's a cat on the chair!
+@你 | 它 是 谁 的 猫 ？ | Whose cat is it?
+@乐乐 | 我 不 认识 它 。 它 真 小 ！ | I don't know it. It's so small!
+@小雨 | 它 喜欢 这儿 。 它 在 这儿 睡觉 。 | It likes it here. It's sleeping here.
+@乐乐 | 它 叫 什么 名字 ？ | What's its name?
+@小雨 | 叫 米米 ， 好 吗 ？ | Let's call it Mimi, okay?
+@王先生 | 好 名字 。 你好 ， 米米 。 | A good name. Hello, Mimi.
+? Where is the cat? | On the chair | Under the table | At Lele's home
+
+# 9 | 几点 | The clock on the wall
+> The wall clock has stopped. Mr Wang says he knows how to mend it. He takes his time.
+! Time goes from big to small, and before the verb: 我今天下午三点喝茶.
+! 几点？ asks for the time. 三点半 is half past three.
+现在 | xiàn zài | now | time | 现在 几 点 ？ | What time is it now? |
+点 | diǎn | o'clock | time | 现在 八 点 。 | It's eight o'clock. | The four dots 灬 underneath are fire.
+半 | bàn | half | num | 现在 三 点 半 。 | It's half past three. | A line straight down the middle.
+分 | fēn | minute (on the clock) | time | 九 点 十 分 。 | Ten past nine. | 八 is dividing, 刀 is a knife: to cut into parts.
+今天 | jīn tiān | today | time | 今天 你 想 吃 什么 ？ | What do you want to eat today? | 天 is day.
+明天 | míng tiān | tomorrow | time | 明天 我 在 家 。 | I'll be at home tomorrow. | 明 bright + 天 day. The next bright day.
+昨天 | zuó tiān | yesterday | time | 昨天 我 买 了 一 本 书 。 | I bought a book yesterday. |
+早上 | zǎo shang | (early) morning | time | 我 早上 喝 牛奶 。 | I drink milk in the morning. | 早 is the sun 日 just up.
+中午 | zhōng wǔ | noon | time | 中午 我 吃 面条 。 | I eat noodles at noon. | 中 is a line through the middle.
+晚上 | wǎn shang | evening, night | time | 你 晚上 喝 茶 吗 ？ | Do you drink tea in the evening? |
+上午 | shàng wǔ | morning (before noon) | time | 今天 上午 他 在 家 。 | He's at home this morning. | above noon.
+下午 | xià wǔ | afternoon | time | 下午 三 点 ， 好 吗 ？ | Three in the afternoon, okay? | below noon.
+时候 | shí hou | (a point in) time, when | time | 你 什么 时候 在 家 ？ | When are you at home? | 什么时候 is the way to ask "when".
+早 | zǎo | early; good morning | adj | 你 今天 很 早 ！ | You're early today! | People say it alone as a greeting: 早！
+晚 | wǎn | late | adj | 太 晚 了 ！ | It's too late! |
+@你 | 王先生 ， 早 ！ 现在 几 点 ？ | Morning, Mr Wang! What time is it?
+@王先生 | 现在 七 点 半 。 | It's half past seven.
+@你 | 你 今天 真 早 ！ | You're really early today!
+@王先生 | 我 女儿 晚上 八 点 在 家 。 她 那儿 是 晚上 。 | My daughter is home at eight in the evening. It's evening where she is.
+@你 | 那儿 是 昨天 晚上 ？ | It's yesterday evening there?
+@王先生 | 是 。 我 的 今天 ， 是 她 的 明天 。 | Yes. My today is her tomorrow.
+? What time is it in the teahouse? | 7:30 in the morning | 8:00 in the evening | Noon
+
+# 10 | 上班下班 | A working day
+> Dr Li falls asleep over her noodles at two in the afternoon. You don't wake her.
+! The verb 去 to go takes the place directly: 去公司, go to the office. No "to" needed.
+! 了 after a verb means it's done: 我吃了, I've eaten.
+起床 | qǐ chuáng | to get up | verb | 你 几 点 起床 ？ | What time do you get up? | 起 rise + 床 bed.
+早饭 | zǎo fàn | breakfast | food | 早饭 你 吃 什么 ？ | What do you have for breakfast? | early + meal.
+午饭 | wǔ fàn | lunch | food | 我 十二 点 吃 午饭 。 | I have lunch at twelve. | noon + meal.
+晚饭 | wǎn fàn | dinner | food | 晚饭 很 好吃 ， 谢谢 ！ | Dinner was delicious, thank you! | late + meal.
+上班 | shàng bān | to go to work | verb | 我 九 点 上班 。 | I start work at nine. | You go up to work…
+下班 | xià bān | to finish work | verb | 你 几 点 下班 ？ | What time do you finish work? | …and come down from it.
+工作 | gōng zuò | work, job; to work | verb | 你 喜欢 你 的 工作 吗 ？ | Do you like your job? |
+公司 | gōng sī | company, office | place | 他 今天 不 在 公司 。 | He isn't at the office today. |
+忙 | máng | busy | adj | 我 今天 很 忙 。 | I'm busy today. | 忄 heart + 亡 lost.
+休息 | xiū xi | to rest | verb | 我 今天 在 家 休息 。 | I'm resting at home today. | 休 is a person 亻 leaning on a tree 木.
+做 | zuò | to do, to make | verb | 你 在 做 什么 ？ | What are you doing? |
+做饭 | zuò fàn | to cook | verb | 我 爸爸 做饭 很 好吃 。 | My dad's cooking is delicious. | make + meal.
+饭 | fàn | meal; rice | food | 你 吃 饭 了 吗 ？ | Have you eaten? | 饣 on the left means food. This question is also a friendly hello.
+去 | qù | to go | verb | 我 去 商店 买 牛奶 。 | I'm going to the shop to buy milk. |
+回 | huí | to go back, to return | verb | 我 六 点 回 家 。 | I go home at six. | A box within a box, going round.
+@你 | 李医生 ， 你 吃 饭 了 吗 ？ | Dr Li, have you eaten?
+@李医生 | 没有 。 我 今天 太 忙 了 。 | No. I've been far too busy today.
+@你 | 你 几 点 起床 ？ | What time did you get up?
+@李医生 | 五 点 。 晚上 十 点 下班 。 | Five. I finish at ten at night.
+@你 | 你 要 休息 ！ 我 去 做饭 。 | You need to rest! I'll go and cook.
+@李医生 | 谢谢 你 。 我 想 吃 面条 … | Thank you. I'd like noodles…
+@小雨 | 你 看 ， 她 睡觉 了 。 | Look, she's fallen asleep.
+? When does Dr Li finish work? | Ten at night | Five in the afternoon | Two o'clock
