@@ -3,6 +3,7 @@ import preact from '@preact/preset-vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
 export default defineConfig({
+  server: { watch: { ignored: ['**/.work/**'] } },
   test: { css: true, include: ['test/**/*.test.ts'] },
   base: '/little-teahouse/',
   build: { target: 'es2020' },
