@@ -74,3 +74,38 @@ mkdirSync('src/data', { recursive: true })
 writeFileSync('src/data/content.json', JSON.stringify({ chapters, words, extra }))
 const sentences = new Set([...words.map((w) => w.ex.zh.join('')), ...chapters.flatMap((c) => c.lines.map((l) => l.zh.join('')))])
 console.log(`${words.length} words, ${chapters.length} chapters, ${sentences.size} different sentences`)
+
+// Orders for the tray: a fixed menu, so each one can have a recorded voice.
+let seed = 7
+const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
+const pick = (a) => a[Math.floor(rnd() * a.length)]
+const N = ['', '一', '两', '三', '四', '五', '六', '七', '八', '九']
+const EN = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine']
+const ITEM = {
+  茶: ['杯', 'cup of tea', 'cups of tea', 'tea'], 水: ['杯', 'glass of water', 'glasses of water', 'water'], 牛奶: ['杯', 'glass of milk', 'glasses of milk', 'milk'],
+  包子: ['个', 'baozi', 'baozi', 'baozi'], 鸡蛋: ['个', 'egg', 'eggs', 'eggs'], 苹果: ['个', 'apple', 'apples', 'apples'], 面包: ['个', 'bread roll', 'bread rolls', 'bread'], 饺子: ['个', 'dumpling', 'dumplings', 'dumplings'],
+}
+const part = (it, n) => ({ zh: [N[n], ITEM[it][0], it], en: `${EN[n]} ${ITEM[it][n === 1 ? 1 : 2]}`, it, n })
+const some = (items, max) => part(pick(items), 1 + Math.floor(rnd() * max))
+const two = (items, max) => { const a = some(items, max); let b; do b = some(items, max); while (b.it === a.it); return [a, b] }
+const DRINK = ['茶', '水'], ALL = Object.keys(ITEM)
+const orders = new Map()
+const add = (ch, zh, en, ...parts) => {
+  const key = zh.join('')
+  if (orders.has(key)) return
+  check(zh, ch, `order ${key}`)
+  orders.set(key, { ch, zh, en, want: Object.fromEntries(parts.map((p) => [p.it, p.n])) })
+}
+while (orders.size < 12) { const a = some(DRINK, 9); add(2, ['我', '要', ...a.zh, '。'], `I’d like ${a.en}.`, a) }
+while (orders.size < 26) { const a = some(ALL, 9); add(3, ['我', '要', ...a.zh, '。'], `I’d like ${a.en}.`, a) }
+while (orders.size < 44) { const [a, b] = two(ALL, 5); add(3, ['我', '要', ...a.zh, '和', ...b.zh, '。'], `I’d like ${a.en} and ${b.en}.`, a, b) }
+while (orders.size < 54) { const [a, b] = two(ALL, 5); add(7, ['我', '买', ...a.zh, '，', '还', '要', ...b.zh, '。'], `I’ll buy ${a.en}, and I also want ${b.en}.`, a, b) }
+while (orders.size < 64) {
+  const [a, b] = two(ALL, 5); let c; do c = pick(ALL); while (c === a.it || c === b.it)
+  add(7, ['我', '不', '要', c, '，', '我', '要', ...a.zh, '和', ...b.zh, '。'], `No ${ITEM[c][3]} for me. I’d like ${a.en} and ${b.en}.`, a, b)
+}
+while (orders.size < 72) { const [a, b] = two(ALL, 5); add(10, ['我', '今天', '很', '忙', '，', '要', ...a.zh, '和', ...b.zh, '。'], `I’m busy today. I’ll have ${a.en} and ${b.en}.`, a, b) }
+while (orders.size < 80) { const [a, b] = two(ALL, 5); add(18, ['请', '给', '我们', ...a.zh, '和', ...b.zh, '，', '谢谢', '。'], `Please give us ${a.en} and ${b.en}, thanks.`, a, b) }
+if (errors.length) { console.error(errors.join('\n')); process.exit(1) }
+writeFileSync('src/data/orders.json', JSON.stringify([...orders.values()]))
+console.log(`${orders.size} orders`)

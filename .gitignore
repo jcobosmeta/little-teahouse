@@ -2,3 +2,4 @@ node_modules/
 dist/
 .work/
 *.local
+public/__bot.js

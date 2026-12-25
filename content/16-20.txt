@@ -107,7 +107,7 @@
 @王先生 | 她 说 … 她 想 回 来 住 。 | She says… she wants to come back to live here.
 ? What does Xiaoxue want to do? | Come back to live | Open a bookshop | Study at another university
 
-# 20 | 爱 | The chair by the window
+# 20 | 爱 | Two cups
 > The first warm day. You set two cups on the table by the window, as always.
 ! Big numbers: 百 hundred, 千 thousand. 一千二百 is 1,200. 零 fills a gap: 一百零五 is 105.
 ! 小时 is a length of time, 点 is a time on the clock: 三个小时 three hours, 三点 three o'clock.
