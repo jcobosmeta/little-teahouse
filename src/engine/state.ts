@@ -16,10 +16,11 @@ export interface Save {
   set: Settings
   started: number
   shifts: number
+  checked: number                     // chapters gone through in the starting check
 }
 export const freshSave = (now: number): Save => ({
   v: 1, coins: 0, earned: 0, emptied: now, cups: {}, up: {}, stories: {}, notes: {}, days: {}, newToday: { day: '', n: 0 }, tones: {},
-  set: { sound: true, pinyin: 'new', pace: 5, writing: true }, started: now, shifts: 0,
+  set: { sound: true, pinyin: 'new', pace: 5, writing: true }, started: now, shifts: 0, checked: 0,
 })
 
 /** Calendar day in local time. A day ends at 4 am, so a late-night shift still counts for the evening. */
@@ -34,7 +35,8 @@ export const dueWords = (s: Save, now: number) =>
 export const nextWords = (s: Save, n: number) => WORDS.filter((w) => !s.cups[w.w]).slice(0, n)
 export const chapterNow = (s: Save) => nextWords(s, 1)[0]?.ch ?? CHAPTERS.length
 export const chapterMet = (s: Save, ch: number) => wordsIn(ch).every((w) => s.cups[w.w])
-export const unreadStory = (s: Save) => CHAPTERS.find((c) => chapterMet(s, c.n) && !s.stories[c.n])
+/** The next story to read. Stories come in order, so one waits while an earlier chapter still has gaps. */
+export const unreadStory = (s: Save) => CHAPTERS.find((c) => c.n <= chapterNow(s) && chapterMet(s, c.n) && !s.stories[c.n])
 
 /** How many new words this shift may bring: fewer when reviews pile up, and capped over the day. */
 export function newQuota(s: Save, now: number) {

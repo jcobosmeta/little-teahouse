@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'preact/hooks'
 import { chestFull, chestHours, costOf, incomePerHour, lvl, UPGRADES, waiting, type Upgrade } from '../engine/economy'
 import { chapterNow, dayKey, daysThisWeek, dueWords, known, newQuota, nextWords, unreadStory } from '../engine/state'
+import { canCheck } from '../engine/place'
 import { offer, type Special } from '../engine/shift'
 import { WORDS } from '../engine/content'
 import { change, fmt, useNow, useSave } from '../game'
@@ -9,7 +10,7 @@ import { Coin, Icon } from './art'
 import { Room } from './Room'
 import { SoundButton } from './Shift'
 
-export function Shop({ onShift, onStory, onSettings }: { onShift: (s: Special) => void; onStory: (n: number) => void; onSettings: () => void }) {
+export function Shop({ onShift, onStory, onCheck, onSettings }: { onCheck: () => void; onShift: (s: Special) => void; onStory: (n: number) => void; onSettings: () => void }) {
   const s = useSave(), now = useNow(1000)
   const [choosing, setChoosing] = useState(false)
   const [pop, setPop] = useState<{ n: number; id: number } | null>(null)
@@ -52,6 +53,7 @@ export function Shop({ onShift, onStory, onSettings }: { onShift: (s: Special) =
           {start ? 'Open the teahouse' : 'Start a shift'}
           <small>{start ? 'About three minutes' : [due && `${due} ${due === 1 ? 'cup has' : 'cups have'} gone cold`, fresh && `${fresh} new ${fresh === 1 ? 'word' : 'words'}`].filter(Boolean).join(' · ') || 'Practice, nothing is due'}</small>
         </button>
+        {canCheck(s) && <button class="chip checkbtn" onClick={onCheck}>{s.checked || !start ? 'Check more words you know' : 'I already know some Chinese'}</button>}
         {story && <button class="storycard" onClick={() => onStory(story.n)}><span class="eyebrow">New story</span><b><span lang="zh-CN" class="zh">{story.zh}</span> {story.en}</b><Icon name="next" /></button>}
         {!start && <InstallCard />}
         {start && <p class="intro">You’ve been given the keys to an old teahouse. Every Chinese word you learn becomes a cup on your shelf, and every cup earns for the shop.</p>}

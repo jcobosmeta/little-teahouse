@@ -4,6 +4,7 @@ import { answer, DAY, HOUR, isDue, MAX_STAGE, newCup, tierOf, WAIT } from '../sr
 import { chestHours, costOf, incomePerHour, setDone, UPGRADES, waiting } from '../src/engine/economy'
 import { canOrder, kindFor, makeTask, offer, ORDERS, pinyinChoices, planShift, sameSentence } from '../src/engine/shift'
 import { dayKey, freshSave, known, newQuota, parseSave, unreadStory, type Save } from '../src/engine/state'
+import { canCheck, checkChapter, closeChapter, placeWord } from '../src/engine/place'
 import { seeded } from '../src/engine/rng'
 
 const T0 = new Date(2026, 11, 25, 10).getTime()
@@ -122,6 +123,47 @@ describe('saves', () => {
   it('unlocks a story when its chapter is met', () => { expect(unreadStory(withWords(14, 1))).toBeUndefined(); expect(unreadStory(withWords(15, 1))?.n).toBe(1) })
   it('eases off new words when reviews pile up', () => {
     const s = withWords(60, 3); expect(newQuota(s, T0)).toBe(5); expect(newQuota(s, T0 + 3 * DAY)).toBe(0)
+  })
+})
+
+describe('starting with some Chinese', () => {
+  const placed = (n: number, skip: string[] = []) => {
+    const s = freshSave(T0)
+    for (let ch = 1; ch <= n; ch++) { for (const q of checkChapter(s, ch, seeded(ch))) if (!skip.includes(q.w.w)) placeWord(s, q.w.w, T0); closeChapter(s, ch) }
+    return s
+  }
+  it('asks about every word once, with four different answers', () => {
+    const s = freshSave(T0)
+    for (const c of CHAPTERS) {
+      const qs = checkChapter(s, c.n, seeded(c.n))
+      expect(qs.map((q) => q.w.w).sort()).toEqual(wordsIn(c.n).map((w) => w.w).sort())
+      for (const q of qs) { expect(new Set(q.opts).size, q.w.w).toBe(4); expect(q.opts).toContain(q.right) }
+    }
+  })
+  it('spreads the first reviews so that new words keep coming', () => {
+    for (const n of [4, 10, 20]) {
+      const s = placed(n)
+      expect(known(s).length).toBe(n * 15)
+      for (let d = 0; d < 30; d++) expect(known(s).filter((w) => s.cups[w.w].due > T0 + d * DAY && s.cups[w.w].due <= T0 + (d + 1) * DAY).length).toBeLessThanOrEqual(13)
+      if (n < 20) expect(newQuota(s, T0)).toBe(5)
+    }
+  })
+  it('teaches the missed words first, then goes on, and keeps the stories in order', () => {
+    const s = placed(6, ['茶', wordsIn(3)[4].w]), q = planShift(s, T0, null, seeded(1))
+    expect(q.filter((t) => t.kind === 'meet').map((t) => t.w.w).slice(0, 2)).toEqual(['茶', wordsIn(3)[4].w])
+    expect(unreadStory(s)).toBeUndefined()
+    s.cups['茶'] = newCup(T0); expect(unreadStory(s)?.n).toBe(1)
+  })
+  it('is only offered before the first shift, and pays nothing for time before the check', () => {
+    const s = placed(5); expect(canCheck(s)).toBe(true); expect(waiting(s, T0)).toBe(0)
+    s.shifts = 1; expect(canCheck(s)).toBe(false); expect(canCheck({ ...placed(20) })).toBe(false)
+  })
+  it('works when everything is already known', () => {
+    const s = placed(20), q = planShift(s, T0, null, seeded(2)); expect(q.length).toBeGreaterThan(5); expect(q.some((t) => t.kind === 'meet')).toBe(false)
+  })
+  it('opens saves from before the check existed', () => {
+    const { checked: _, ...old } = { ...withWords(40, 3), shifts: 12 }; const s = parseSave(JSON.stringify(old))!
+    expect(s.checked).toBe(0); expect(canCheck(s)).toBe(false); expect(known(s).length).toBe(40)
   })
 })
 

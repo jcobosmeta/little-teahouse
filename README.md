@@ -6,6 +6,8 @@ A small game for learning beginner Chinese (HSK 1, 300 words), made for a phone.
 
 You reopen an old teahouse. Every word you learn is a teacup that earns for the shop, and its glaze gets finer the longer you remember it. Forget one and it cracks, then you mend it with gold. Customers order in Chinese, and each chapter ends with a short story written only with words you already know.
 
+Already know some Chinese? Before your first shift, a quick check puts the words you know straight on the shelf.
+
 **Work in progress.** It is built for one person's daily habit, and public mostly because that makes the hosting free. You are welcome to play too.
 
 ## How it's made

@@ -91,3 +91,4 @@ a { color: var(--pine-d); }
 .shift:has(.feedback.bad) .serve { padding-bottom: 200px; } .shift:has(.feedback.bad) :is(.opts, .menu, .tiles) { margin-top: 0; }
 .praise { display: inline-flex; align-items: baseline; gap: 2px 8px; } .praise small { font-size: 15px; font-weight: 500; }
 @media (hover: hover) and (pointer: fine) { .shift :is(.opts, .menu, .tiles) { margin-top: 18px; } }
+.checkbtn { justify-self: center; } .opts .ghost { min-height: 50px; }

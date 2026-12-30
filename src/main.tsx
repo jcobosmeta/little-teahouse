@@ -4,6 +4,7 @@ import { registerSW } from 'virtual:pwa-register'
 import type { Special } from './engine/shift'
 import { dueWords, unreadStory } from './engine/state'
 import { useNow, useSave } from './game'
+import { Check } from './ui/Check'
 import { Cups } from './ui/Cups'
 import { Settings } from './ui/Settings'
 import { Shift } from './ui/Shift'
@@ -13,7 +14,7 @@ import { Tones } from './ui/Tones'
 import './style.css'
 
 type Tab = 'shop' | 'cups' | 'stories' | 'tones'
-type Full = { shift: Special } | { story: number } | null
+type Full = { shift: Special } | { story: number } | { check: true } | null
 const TABS: [Tab, string, string][] = [['shop', '店', 'Shop'], ['cups', '杯', 'Cups'], ['stories', '书', 'Stories'], ['tones', '声', 'Tones']]
 
 // A new version waits until you are back in the shop, so it never cuts a shift short.
@@ -45,11 +46,12 @@ function App() {
 
   if (full && 'shift' in full) return <Shift special={full.shift} onEnd={(story) => setFull(story ? { story } : null)} />
   if (full && 'story' in full) return <Story n={full.story} onEnd={() => setFull(null)} />
+  if (full && 'check' in full) return <Check onEnd={() => setFull(null)} />
   const flag = { shop: false, cups: dueWords(s, now).length > 0, stories: !!unreadStory(s), tones: false }
   return (
     <>
       <main>
-        {tab === 'shop' && <Shop onShift={(shift) => setFull({ shift })} onStory={(story) => setFull({ story })} onSettings={() => setSettings(true)} />}
+        {tab === 'shop' && <Shop onShift={(shift) => setFull({ shift })} onStory={(story) => setFull({ story })} onCheck={() => setFull({ check: true })} onSettings={() => setSettings(true)} />}
         {tab === 'cups' && <Cups />}{tab === 'stories' && <Stories onOpen={(story) => setFull({ story })} />}{tab === 'tones' && <Tones />}
       </main>
       <nav class="tabs">{TABS.map(([id, zh, en]) => <button key={id} aria-current={tab === id ? 'page' : undefined} onClick={() => setTab(id)}><b lang="zh-CN" class="zh">{zh}</b><span>{en}</span>{flag[id] && <i class="dot" />}</button>)}</nav>
