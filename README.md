@@ -27,6 +27,10 @@ npm run build
 
 The Chinese was written with Claude and checked by script, not yet by a native speaker. Corrections are welcome.
 
+## Licence
+
+The code, sentences, stories and drawings are under the [MIT licence](LICENSE): use them as you like, and keep the copyright notice. The borrowed parts below keep their own licences.
+
 ## Credits
 
 - Word and syllable recordings: [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez. Trimmed, levelled and repacked here; those clips stay under CC BY-SA 4.0.

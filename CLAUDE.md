@@ -10,4 +10,5 @@ HSK 1 learning game, made for a mid-range Android phone (Chrome, installed as a 
 - New or changed sentences need new audio: `.work/` (not in git) holds the voice model and scripts, then `tools/build-assets.py`. Check every clip with speech recognition, and single characters for the right reading (只 zhī, 还 hái, 了 le).
 - After adding Chinese text anywhere, rebuild the font (`tools/build-assets.py font`): it only holds the characters in use.
 - The whole game should stay well under 200 MB. It is about 10 MB.
+- Our own work is MIT (`LICENSE`). Anything borrowed keeps its own licence: list it in the README credits and in `tools/licenses.mjs`, which writes the `licenses.txt` shipped with the game.
 - Commit messages: plain, one line of what changed.
