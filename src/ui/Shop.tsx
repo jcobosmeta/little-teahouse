@@ -10,9 +10,9 @@ import { Coin, Icon } from './art'
 import { Room } from './Room'
 import { SoundButton } from './Shift'
 
-export function Shop({ onShift, onStory, onCheck, onSettings }: { onCheck: () => void; onShift: (s: Special) => void; onStory: (n: number) => void; onSettings: () => void }) {
+export function Shop({ choose, onShift, onStory, onCheck, onSettings }: { choose: boolean; onCheck: () => void; onShift: (s: Special) => void; onStory: (n: number) => void; onSettings: () => void }) {
   const s = useSave(), now = useNow(1000)
-  const [choosing, setChoosing] = useState(false)
+  const [choosing, setChoosing] = useState(choose)
   const [pop, setPop] = useState<{ n: number; id: number } | null>(null)
   const pile = waiting(s, now), full = chestFull(s, now), rate = incomePerHour(s, now)
   const due = dueWords(s, now).length, fresh = Math.min(newQuota(s, now), nextWords(s, 99).length), story = unreadStory(s)

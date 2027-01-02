@@ -2,7 +2,7 @@ import { render } from 'preact'
 import { useEffect, useState } from 'preact/hooks'
 import { registerSW } from 'virtual:pwa-register'
 import type { Special } from './engine/shift'
-import { dueWords, unreadStory } from './engine/state'
+import { newlyCold, unreadStory } from './engine/state'
 import { useNow, useSave } from './game'
 import { Check } from './ui/Check'
 import { Cups } from './ui/Cups'
@@ -32,6 +32,7 @@ document.addEventListener('visibilitychange', () => {
 function App() {
   const s = useSave(), now = useNow(30_000)
   const [tab, setTab] = useState<Tab>('shop'), [full, setFull] = useState<Full>(null), [settings, setSettings] = useState(false)
+  const [choose, setChoose] = useState(false)     // open the shop with the specials already showing
   // The phone's back button closes a shift, a story or the settings instead of leaving the game.
   const deep = !!full || settings
   useEffect(() => {
@@ -43,16 +44,17 @@ function App() {
   }, [deep])
   useEffect(() => { scrollTo(0, 0) }, [tab, full])
   useEffect(() => { busy = deep; refresh() }, [deep])
+  useEffect(() => { setChoose(false) }, [choose])  // once only: the shop has already read it
 
   if (full && 'shift' in full) return <Shift special={full.shift} onEnd={(story) => setFull(story ? { story } : null)} />
   if (full && 'story' in full) return <Story n={full.story} onEnd={() => setFull(null)} />
   if (full && 'check' in full) return <Check onEnd={() => setFull(null)} />
-  const flag = { shop: false, cups: dueWords(s, now).length > 0, stories: !!unreadStory(s), tones: false }
+  const flag = { shop: false, cups: tab !== 'cups' && newlyCold(s, now), stories: !!unreadStory(s), tones: false }
   return (
     <>
       <main>
-        {tab === 'shop' && <Shop onShift={(shift) => setFull({ shift })} onStory={(story) => setFull({ story })} onCheck={() => setFull({ check: true })} onSettings={() => setSettings(true)} />}
-        {tab === 'cups' && <Cups />}{tab === 'stories' && <Stories onOpen={(story) => setFull({ story })} />}{tab === 'tones' && <Tones />}
+        {tab === 'shop' && <Shop choose={choose} onShift={(shift) => setFull({ shift })} onStory={(story) => setFull({ story })} onCheck={() => setFull({ check: true })} onSettings={() => setSettings(true)} />}
+        {tab === 'cups' && <Cups onShift={() => { setChoose(true); setTab('shop') }} />}{tab === 'stories' && <Stories onOpen={(story) => setFull({ story })} />}{tab === 'tones' && <Tones />}
       </main>
       <nav class="tabs">{TABS.map(([id, zh, en]) => <button key={id} aria-current={tab === id ? 'page' : undefined} onClick={() => setTab(id)}><b lang="zh-CN" class="zh">{zh}</b><span>{en}</span>{flag[id] && <i class="dot" />}</button>)}</nav>
       {settings && <Settings onClose={() => setSettings(false)} />}

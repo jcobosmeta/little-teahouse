@@ -2,34 +2,39 @@ import { useEffect, useState } from 'preact/hooks'
 import { CHAPTERS, pyOf, wordsIn, type Word } from '../engine/content'
 import { setDone, cupIncome } from '../engine/economy'
 import { isDue, TIERS, tierOf } from '../engine/srs'
-import { chapterNow, known } from '../engine/state'
-import { hasClip, say, wordKey } from '../audio'
-import { fmt, useNow, useSave } from '../game'
+import { chapterNow, dueWords, known } from '../engine/state'
+import { audioCtx, hasClip, say, wordKey } from '../audio'
+import { change, fmt, useNow, useSave } from '../game'
 import { CupArt, Icon } from './art'
 import { Also, Tips } from './Shift'
 import { Strokes } from './Strokes'
 import { Zh } from './Zh'
 
-export function Cups() {
+export function Cups({ onShift }: { onShift: () => void }) {
   const s = useSave(), now = useNow(30_000), at = chapterNow(s)
   const [open, setOpen] = useState<Word | null>(null)
+  const cold = dueWords(s, now).length
+  // Having looked is what clears the dot on the tab, also for cups that went cold while you were here.
+  useEffect(() => { const look = () => change((x) => { x.looked = Date.now() }); look(); return look }, [])
   const count = TIERS.map((_, i) => known(s).filter((w) => tierOf(s.cups[w.w].s) === i).length)
   return (
     <div class="page cups">
       <h1>Your cups</h1>
       {known(s).length === 0 ? <p class="lead">Every word you learn is a cup. Look after it and its glaze gets finer. The first five are waiting downstairs.</p>
         : <ul class="tiers">{TIERS.map((t, i) => <li key={t.name}><b>{count[i]}</b><span>{t.name}</span></li>)}</ul>}
+      {cold > 0 && <button class="storycard coldcard" onClick={() => { if (s.set.sound) audioCtx(); onShift() }}><span class="eyebrow"><i class="dot" /> {cold} {cold === 1 ? 'cup has' : 'cups have'} gone cold</span><b>Warm {cold === 1 ? 'it' : 'them'} up in a shift</b><Icon name="next" /></button>}
       {CHAPTERS.map((c) => {
         const ws = wordsIn(c.n), met = ws.filter((w) => s.cups[w.w]).length
         if (c.n > at + 1) return null
         return (
           <section key={c.n} class="shelf">
-            <h2><span lang="zh-CN" class="zh">{c.zh}</span> {c.en}<small>{setDone(s, c.n) ? 'Full set · +10% for everything' : `${met} of 15`}</small></h2>
-            <div class="row5">{ws.map((w) => { const cup = s.cups[w.w]; return (
-              <button key={w.w} class="cupbtn" disabled={!cup} aria-label={cup ? `${w.w}, ${w.en}` : 'Not met yet'} onClick={() => setOpen(w)}><CupArt cup={cup} word={w.w} cold={cup && isDue(cup, now)} /></button>) })}</div>
+            <h2><span lang="zh-CN" class="zh">{c.zh}</span> {c.en}<small>{setDone(s, c.n) ? 'Full set · +10%' : `${met} of 15`}</small></h2>
+            <div class="row5">{ws.map((w) => { const cup = s.cups[w.w], off = cup && isDue(cup, now); return (
+              <button key={w.w} class="cupbtn" disabled={!cup} aria-label={cup ? `${w.w}, ${w.en}${off ? ', gone cold' : ''}` : 'Not met yet'} onClick={() => setOpen(w)}><CupArt cup={cup} word={w.w} cold={off} />{off && <i class="dot" />}</button>) })}</div>
             {met >= 4 && <details><summary>Notes for this chapter</summary><Tips ch={c.n} /></details>}
           </section>)
       })}
+      {known(s).length > 0 && <p class="foot">When all 15 cups of a chapter are celadon or finer, the set is full and everything earns 10% more.</p>}
       {at < 19 && <p class="foot">{20 - at - 1} more shelves after these.</p>}
       {open && <Detail w={open} onClose={() => setOpen(null)} />}
     </div>

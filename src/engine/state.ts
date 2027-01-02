@@ -17,10 +17,11 @@ export interface Save {
   started: number
   shifts: number
   checked: number                     // chapters gone through in the starting check
+  looked: number                      // when the cups page was last open
 }
 export const freshSave = (now: number): Save => ({
   v: 1, coins: 0, earned: 0, emptied: now, cups: {}, up: {}, stories: {}, notes: {}, days: {}, newToday: { day: '', n: 0 }, tones: {},
-  set: { sound: true, pinyin: 'new', pace: 5, writing: true }, started: now, shifts: 0, checked: 0,
+  set: { sound: true, pinyin: 'new', pace: 5, writing: true }, started: now, shifts: 0, checked: 0, looked: 0,
 })
 
 /** Calendar day in local time. A day ends at 4 am, so a late-night shift still counts for the evening. */
@@ -32,6 +33,8 @@ export function dayKey(now: number) {
 export const known = (s: Save) => WORDS.filter((w) => s.cups[w.w])
 export const dueWords = (s: Save, now: number) =>
   known(s).filter((w) => isDue(s.cups[w.w], now)).sort((a, b) => s.cups[a.w].due - s.cups[b.w].due)
+/** Cups that went cold since you last looked at the shelves: the only reason for a dot on the Cups tab. */
+export const newlyCold = (s: Save, now: number) => dueWords(s, now).some((w) => s.cups[w.w].due > s.looked)
 export const nextWords = (s: Save, n: number) => WORDS.filter((w) => !s.cups[w.w]).slice(0, n)
 export const chapterNow = (s: Save) => nextWords(s, 1)[0]?.ch ?? CHAPTERS.length
 export const chapterMet = (s: Save, ch: number) => wordsIn(ch).every((w) => s.cups[w.w])

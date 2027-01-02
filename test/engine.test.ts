@@ -3,7 +3,7 @@ import { byWord, CHAPTERS, glossLine, isPunct, joinPy, pyOf, WORDS, wordsIn } fr
 import { answer, DAY, HOUR, isDue, MAX_STAGE, newCup, tierOf, WAIT } from '../src/engine/srs'
 import { chestHours, costOf, incomePerHour, setDone, UPGRADES, waiting } from '../src/engine/economy'
 import { canOrder, kindFor, makeTask, offer, ORDERS, pinyinChoices, planShift, sameSentence } from '../src/engine/shift'
-import { dayKey, freshSave, known, newQuota, parseSave, unreadStory, type Save } from '../src/engine/state'
+import { dayKey, freshSave, known, newlyCold, newQuota, parseSave, unreadStory, type Save } from '../src/engine/state'
 import { canCheck, checkChapter, closeChapter, placeWord } from '../src/engine/place'
 import { seeded } from '../src/engine/rng'
 
@@ -165,6 +165,16 @@ describe('starting with some Chinese', () => {
     const { checked: _, ...old } = { ...withWords(40, 3), shifts: 12 }; const s = parseSave(JSON.stringify(old))!
     expect(s.checked).toBe(0); expect(canCheck(s)).toBe(false); expect(known(s).length).toBe(40)
   })
+})
+
+describe('the dot on the Cups tab', () => {
+  it('goes once you have looked, and comes back only when another cup goes cold', () => {
+    const s = withWords(3, 3); expect(newlyCold(s, T0)).toBe(false)
+    s.cups['你'].due = T0 + HOUR; expect(newlyCold(s, T0 + HOUR)).toBe(true)
+    s.looked = T0 + HOUR; expect(newlyCold(s, T0 + HOUR)).toBe(false); expect(newlyCold(s, T0 + 2 * HOUR)).toBe(false)
+    expect(newlyCold(s, T0 + DAY)).toBe(true)
+  })
+  it('opens saves from before it was kept', () => { const { looked: _, ...old } = withWords(3, 3); expect(parseSave(JSON.stringify(old))!.looked).toBe(0) })
 })
 
 describe('a month of play', () => {
